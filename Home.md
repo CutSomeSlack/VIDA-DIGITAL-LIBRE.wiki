@@ -4,19 +4,19 @@ Acá te vas a encontrar la siguiente info, como apoyo para el encuentro del vier
 
 ## Temas
 
-#### 1.  Instalación del software ####
+1. Instalación del software
 
-####   1.1  [En Ubuntu](https://github.com/CutSomeSlack/VIDA-DIGITAL-LIBRE/wiki/1.-Instalaci%C3%B3n-del-software#11-en-ubuntu) ####
+    1.1 [Ubuntu](https://github.com/CutSomeSlack/VIDA-DIGITAL-LIBRE/wiki/1.-Instalaci%C3%B3n-del-software#11-en-ubuntu)
 
-   1.1.1  [LMMS](https://github.com/CutSomeSlack/VIDA-DIGITAL-LIBRE/wiki/1.-Instalaci%C3%B3n-del-software#111-lmms)
-     
-   1.1.2  [Audacity](https://github.com/CutSomeSlack/VIDA-DIGITAL-LIBRE/wiki/1.-Instalaci%C3%B3n-del-software#112-audacity)
+          1.1.1 [LMMS](https://github.com/CutSomeSlack/VIDA-DIGITAL-LIBRE/wiki/1.-Instalaci%C3%B3n-del-software#111-lmms)
+ 
+          1.1.2 [Audacity](https://github.com/CutSomeSlack/VIDA-DIGITAL-LIBRE/wiki/1.-Instalaci%C3%B3n-del-software#112-audacity)
 
-####   1.2  [En Windows 7-10](https://github.com/CutSomeSlack/VIDA-DIGITAL-LIBRE/wiki/1.-Instalaci%C3%B3n-del-software#12-en-windows-7-10) ####
+   1.2 [En Windows 7-10](https://github.com/CutSomeSlack/VIDA-DIGITAL-LIBRE/wiki/1.-Instalaci%C3%B3n-del-software#12-en-windows-7-10)
 
-   1.2.1 [LMMS](https://github.com/CutSomeSlack/VIDA-DIGITAL-LIBRE/wiki/1.-Instalaci%C3%B3n-del-software#121-lmms)
-    
-   1.2.2 [Audacity](https://github.com/CutSomeSlack/VIDA-DIGITAL-LIBRE/wiki/1.-Instalaci%C3%B3n-del-software#122-audacity) 
+         1.2.1 [LMMS](https://github.com/CutSomeSlack/VIDA-DIGITAL-LIBRE/wiki/1.-Instalaci%C3%B3n-del-software#121-lmms)
+
+         1.2.2 [Audacity](https://github.com/CutSomeSlack/VIDA-DIGITAL-LIBRE/wiki/1.-Instalaci%C3%B3n-del-software#122-audacity)
 
 2. Conociendo las herramientas
 
