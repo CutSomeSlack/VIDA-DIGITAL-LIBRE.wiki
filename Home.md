@@ -61,3 +61,7 @@ Acá te vas a encontrar la siguiente info, como apoyo para el encuentro del vier
     5.2 Tamaños, formatos y proporciones
 
     5.3 Crear una imagen con GIMP
+
+---
+
+Glosario
