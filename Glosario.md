@@ -1,5 +1,5 @@
 El siguiente es un glosario en construcción, basado en éste que nos encontramos en la wiki de LMMS.
-¿Falta un término? ¡Ayudanos a construirlo!
+¿Falta algo? ¡Danos una mano!
 
 
 ### A
