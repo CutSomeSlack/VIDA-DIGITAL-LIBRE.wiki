@@ -83,4 +83,6 @@ Si usas GNU/Linux estás de suerte! [Aquí](https://github.com/luongvo209/Awesom
 
 #### Comunidad LMMS hispano | Pinterest - [Página web](https://ar.pinterest.com/pin/238127899031946896/) 
 
+#### Cubician (Video tutoriales de LMMS, inglés) | Youtube - [Página web](https://www.youtube.com/user/CubicianOfficial/playlists)
+
 
