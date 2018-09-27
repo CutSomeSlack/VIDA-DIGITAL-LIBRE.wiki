@@ -1,37 +1,29 @@
 ## Software
 
-#### Ardour
+#### Ardour - [Página web](https://ardour.org/)
 
 Es una DAW (Digital Audio Workstation) avanzada para GNU/Linux, Mac y Windows con licencia GPLv2. Tiene un costo a elección del usuario a partir de U$D 1.
 
-[Página web](https://ardour.org/)
 
-#### MuseScore
+#### MuseScore - [Página web](https://musescore.org/en)
 
 Este software sirve para trabajar con partituras. Lee, crea y reproduce lo que vemos en notación musical. Nos permite elegir configuraciones para diferentes instrumentos, extenderlo con plugins, y muchas cosas más.
 
-[Página web](https://musescore.org/en)
 
-
-#### GIMP
+#### GIMP - [Página web](https://www.gimp.org/)
 
 El programa de edición de imágenes libre más completo, cuenta con muchas herramientas para llevar a cabo desde ediciones simples hasta proyectos profesionales. Además, tiene una comunidad enorme detrás, así que siempre vas a encontrar tutoriales y otra info en español, inglés y otros idiomas también
 
-[Página web](https://www.gimp.org/)
 
-
-#### Joy2Key
+#### Joy2Key - [Página web](https://joytokey.net/en/)
 
 Programa para asignar los botones de un joystick a las teclas de una computadora. El programa fue pensado originalmente para jugar con joystick a juegos que no tienen esa opción, pero puede aplicarse a casi cualquier otro programa (ej: LMMS).
 
-[Página web](https://joytokey.net/en/)
 
-
-#### SharpKeys
+#### SharpKeys - [Página web](https://github.com/randyrants/sharpkeys)
 
 Una alternativa a Joy2Key, pero exclusiva de Windows. 
 
-[Página web](https://github.com/randyrants/sharpkeys)
 
 ## YAPA!
 
