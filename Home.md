@@ -24,7 +24,7 @@ En Windows
 
 Pantalla principal de LMMS
 
-antalla principal de Audacity
+Pantalla principal de Audacity
 
 
 ---
