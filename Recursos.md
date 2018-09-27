@@ -39,9 +39,27 @@ Si usas GNU/Linux estás de suerte! [Aquí](https://github.com/luongvo209/Awesom
 
 ---
 
-### Bancos de sonido
+### Bancos de sonidos donde encontrarás contenidos libres
 
 #### FreeSound - [Página web](https://freesound.org/)
+
+#### CC Trax - [Página web](https://cctrax.com/)
+
+#### FMA | Free Music Archive - [Página web](http://freemusicarchive.org/)
+
+#### HearThis - [Página web](https://hearthis.at/creative-commons/)
+
+#### Moby Gratis - [Página web](http://www.mobygratis.com/)
+
+#### FreePlay - [Página web](https://freeplaymusic.com/#/)
+
+#### SoundClick - [Página web](https://www.soundclick.com/business/license_list.cfm?)
+
+#### Incompetech - [Página web](https://incompetech.com/music/royalty-free/)
+
+#### MusOpen - [Página web](https://musopen.org/)
+
+
 
 ---
 
@@ -58,3 +76,19 @@ Si usas GNU/Linux estás de suerte! [Aquí](https://github.com/luongvo209/Awesom
 #### FreeSoundBible - [Página web](http://soundbible.com/)
 
 #### Soundcloud (Contenidos Creative Commons) - [Página web](https://soundcloud.com/wearecc/)
+
+---
+
+### Comunidades / Aprendizaje
+
+#### Canal LMMS en español | YouTube - [Página web](https://www.youtube.com/watch?v=kxw9AF5Icm4)
+
+#### Khan Academy en español | Música - [Página web](https://es.khanacademy.org/humanities/music)
+
+#### Sub de LMMS en Reddit (Inglés) - [Página web](https://reddit.com/r/lmms)
+
+#### Manual LMMS en castellano | Contenedor Digital, Gob. de la Ciudad de Buenos Aires - [Página web](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=16&ved=2ahUKEwiDr9SMrdvdAhUDf5AKHfjxCs0QFjAPegQIARAC&url=https%3A%2F%2Fcontenedor-digital.buenosaires.gob.ar%2Fdescargar%2F50bc01-tutorial-lmms.pdf&usg=AOvVaw1nnYDuIISdlta6XmNayCxT)
+
+#### Comunidad LMMS hispano | Pinterest - [Página web](https://ar.pinterest.com/pin/238127899031946896/) 
+
+
