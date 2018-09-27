@@ -66,3 +66,6 @@ Acá te vas a encontrar la siguiente info, como apoyo para el encuentro del vier
 ---
 
 Glosario
+
+[Recursos](https://github.com/CutSomeSlack/VIDA-DIGITAL-LIBRE/wiki/Recursos)
+
