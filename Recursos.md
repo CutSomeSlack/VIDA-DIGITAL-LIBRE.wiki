@@ -75,6 +75,8 @@ Si usas GNU/Linux estás de suerte! [Aquí](https://github.com/luongvo209/Awesom
 
 #### Canal LMMS en español | YouTube - [Página web](https://www.youtube.com/watch?v=kxw9AF5Icm4)
 
+#### LMMS | Plataforma de intercambio - [Página web](https://lmms.io/lsp/)
+
 #### Khan Academy en español | Música - [Página web](https://es.khanacademy.org/humanities/music)
 
 #### Sub de LMMS en Reddit (Inglés) - [Página web](https://reddit.com/r/lmms)
