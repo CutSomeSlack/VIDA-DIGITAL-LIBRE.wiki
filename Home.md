@@ -19,12 +19,14 @@ En Windows
 
 [Audacity](https://github.com/CutSomeSlack/VIDA-DIGITAL-LIBRE/wiki/1.-Instalaci%C3%B3n-del-software#audacity-1)
 
+---
 
 #### Conociendo las herramientas ####
 
-Pantalla principal de LMMS
+[Pantalla principal de LMMS](https://github.com/CutSomeSlack/VIDA-DIGITAL-LIBRE/wiki/2.-Conociendo-las-herramientas:-LMMS)
 
-Pantalla principal de Audacity
+[Pantalla principal de Audacity](https://github.com/CutSomeSlack/VIDA-DIGITAL-LIBRE/wiki/3.-Conociendo-las-herramientas:-Audacity)
+
 
 
 ---
