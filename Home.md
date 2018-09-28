@@ -39,4 +39,6 @@ En Windows
 
 [Glosario](https://github.com/CutSomeSlack/VIDA-DIGITAL-LIBRE/wiki/Glosario)
 
+[Preguntas frecuentes](https://github.com/CutSomeSlack/VIDA-DIGITAL-LIBRE/wiki/Preguntas-frecuentes)
+
 [Recursos](https://github.com/CutSomeSlack/VIDA-DIGITAL-LIBRE/wiki/Recursos)
