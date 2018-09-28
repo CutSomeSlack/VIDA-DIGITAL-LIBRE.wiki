@@ -15,7 +15,7 @@ Este software sirve para trabajar con partituras. Lee, crea y reproduce lo que v
 El programa de edición de imágenes libre más completo, cuenta con muchas herramientas para llevar a cabo desde ediciones simples hasta proyectos profesionales. Además, tiene una comunidad enorme detrás, así que siempre vas a encontrar tutoriales y otra info en español, inglés y otros idiomas también
 
 
-#### Joy2Key - [Página web](https://joytokey.net/en/)
+#### Antimicro - [Página web](https://launchpad.net/~mdeguzis/+archive/ubuntu/libregeek/+build/14966929)
 
 Programa para asignar los botones de un joystick a las teclas de una computadora. El programa fue pensado originalmente para jugar con joystick a juegos que no tienen esa opción, pero puede aplicarse a casi cualquier otro programa (ej: LMMS).
 
