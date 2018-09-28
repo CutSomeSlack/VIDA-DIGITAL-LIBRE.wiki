@@ -1,6 +1,7 @@
 #### ¿Por qué Software Libre? ####
 
 No muchos sabemos de dónde provienen las cosas que compramos o usamos. En mi caso, me interesa el origen del software porque la filosofía detrás de la producción invita a la libertad. Libertad de ver cómo está hecho, para aprender a hacer mi propia versión de las cosas. Libertad a hacer cambios, a tomar decisiones. Y sobre todo, a no ser tratado como un delincuente por copiarlo en la computadora de otra persona.
+
 No es una cuestión de gratuidad, aunque eso (de paso) da acceso irrestricto, seguro y legal a personas cuya economía está relegada, pero sigue viviendo en un mundo en el que las computadoras existen y sirven para un montón de cosas.
 
 #### ¿Qué gana un tipo que hace Software Libre? ####
@@ -9,11 +10,14 @@ La recompensa mayor suele ser intangible, como las mejores cosas de la vida. Y y
 
 > “Únicamente los niños saben lo que buscan. Pierden el tiempo con una muñeca de trapo que viene a ser lo más importante para ellos y si se la quitan, lloran…”.
 
-Nuestra muñeca es la libertad, y el precio de nuestra libertad es nuestro tiempo. En la vereda de enfrente está la prisión, que puede tener muchas formas. Las corporaciones nos encierran cada vez más en sus paradigmas privativos, que van en contra de nuestra manera de pensar. Queremos compartir, ser horizontales y colaborativos. No nos interesa estar sobre otre, ni nos gusta que otre se crea encima nuestre.
+Nuestra muñeca es la libertad, y el precio de nuestra libertad es nuestro tiempo. En la vereda de enfrente está la prisión, que puede tener muchas formas. Las corporaciones nos encierran cada vez más en sus paradigmas privativos, que van en contra de nuestra manera de pensar. Queremos compartir, ser horizontales y colaborativos. 
+
+No nos interesa estar sobre otre, ni nos gusta que otre se crea encima nuestre.
 
 #### ¿Por qué un sistema en un pendrive? ####
 
 ¡Porque a veces no tenemos computadoras! Con un pendrive podemos llevar en el bolsillo un sistema operativo (_en criollo:_ un montón de programas listos para usarse). Imaginate que le pedís la compu a X y está forrada en virus. Por más que exista la mejor onda entre los humanos, la máquina podría comprometer nuestro trabajo. Si usas un USB "en vivo" no te perseguís, por un puñado de razones técnicas bien fundadas.
+
 En este taller usamos Ubuntu 18.04 (Bionic Beaver, o _El Castor Biónico_), pero hay cantidad de distribuciones GNU/Linux diferentes para probar, cada una orientada a usuaries distintes y cargadas con programas útiles.
 
 #### Pero pará... ¿qué sistemas operativos conocés? ####
