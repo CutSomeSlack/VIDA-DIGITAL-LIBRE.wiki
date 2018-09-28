@@ -29,9 +29,11 @@ En Windows
 
 ---
 
-## Trabajando con audio
+#### Trabajando con audio ####
 
 [Limpiando la grabación de voces con Audacity](https://github.com/CutSomeSlack/VIDA-DIGITAL-LIBRE/wiki/4.-Limpiando-la-grabaci%C3%B3n-de-voces-con-Audacity)
+
+
 
 ---
 
